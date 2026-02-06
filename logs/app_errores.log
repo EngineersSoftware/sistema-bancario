@@ -1,0 +1,30 @@
+20:45:09.135 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $200.0
+20:45:09.139 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $300.0
+20:45:39.771 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $200.0
+20:45:39.774 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $200.0
+20:45:55.359 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $200.0
+20:45:55.364 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $300.0
+20:49:10.752 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $600.0
+20:49:10.756 [main] WARN  com.devsenior.andresh.domain.services.CajeroService - [REGLA DE NEGOCIO VIOLADA] Fondos insuficientes en cuenta: 123456
+20:52:25.042 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $500.0
+20:52:25.046 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $0.0
+20:52:58.565 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $200.0
+20:52:58.572 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $300.0
+20:52:58.601 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $500.0
+20:52:58.602 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $0.0
+20:52:58.609 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $600.0
+20:52:58.609 [main] WARN  com.devsenior.andresh.domain.services.CajeroService - [REGLA DE NEGOCIO VIOLADA] Fondos insuficientes en cuenta: 123456
+20:56:20.087 [main] INFO  com.devsenior.andresh.Main - Iniciando sistema bancario...
+20:56:20.122 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $100.0
+20:56:20.123 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Juan Manuel. Nuevo saldo: $400.0
+20:56:20.124 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $1000.0
+20:56:20.124 [main] WARN  com.devsenior.andresh.domain.services.CajeroService - [REGLA DE NEGOCIO VIOLADA] Fondos insuficientes en cuenta: 123-456
+20:56:20.158 [main] WARN  com.devsenior.andresh.Main - [ALERTA] El usuario intento retirar mucho dinero
+20:56:20.165 [main] INFO  com.devsenior.andresh.Main - Saldo final en la cuenta: $400.0
+20:56:20.169 [main] INFO  com.devsenior.andresh.Main - Sistema bancario finalizado.
+20:57:04.239 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $200.0
+20:57:04.245 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $300.0
+20:57:04.294 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $500.0
+20:57:04.295 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - RETIRO EXITOSO. Titular: Andres. Nuevo saldo: $0.0
+20:57:04.310 [main] INFO  com.devsenior.andresh.domain.services.CajeroService - Iniciando solicitud de retiro por: $600.0
+20:57:04.313 [main] WARN  com.devsenior.andresh.domain.services.CajeroService - [REGLA DE NEGOCIO VIOLADA] Fondos insuficientes en cuenta: 123456

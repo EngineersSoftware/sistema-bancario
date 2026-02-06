@@ -23,4 +23,5 @@ public class CajeroService {
         LOG.info("RETIRO EXITOSO. Titular: {}. Nuevo saldo: ${}", cuenta.getTitular(), cuenta.getSaldo());
     }
 
+    // Screaming Architecture
 }
